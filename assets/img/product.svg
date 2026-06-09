@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-label="Предметна фотозйомка">
+  <rect width="420" height="300" rx="26" fill="#ead7cd"/>
+  <rect x="132" y="84" width="156" height="156" rx="30" fill="#ffffff"/>
+  <circle cx="210" cy="162" r="50" fill="#3c2b26"/>
+  <circle cx="210" cy="162" r="22" fill="#f5d6c6"/>
+  <path d="M120 254h180" stroke="#b58470" stroke-width="10" stroke-linecap="round"/>
+</svg>

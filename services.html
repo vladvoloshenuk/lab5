@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Послуги — Юлія Калвенко</title>
+  <meta name="description" content="Мобільна сторінка послуг фотографа Юлії Калвенко з короткими пакетами зйомки, активним телефоном і формою заявки.">
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до вмісту</a>
+  <header class="mobile-header">
+    <nav class="nav-shell" aria-label="Головна навігація">
+      <div class="d-flex align-items-center justify-content-between">
+        <a class="brand-link" href="index.html" aria-label="На головну сторінку">
+          <span class="brand-mark">ЮК</span>
+          <span><span class="brand-name-full">Юлія </span>Калвенко</span>
+        </a>
+        <button class="menu-button" type="button" aria-controls="main-menu" aria-expanded="false" data-menu-button>☰</button>
+      </div>
+      <div class="mobile-menu" id="main-menu" data-menu>
+        <a href="index.html">Головна</a>
+        <a href="gallery.html">Галерея</a>
+        <a class="active" href="services.html">Послуги</a>
+        <a href="tel:+380671234567">Подзвонити</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="content">
+    <section class="page-section" aria-labelledby="services-title">
+      <p class="kicker">Пакети зйомок</p>
+      <h1 id="services-title">Послуги та вартість фотозйомки</h1>
+      <p class="section-note">Сторінка містить короткий опис послуг, щоб користувач міг швидко порівняти варіанти на смартфоні. Кнопка дзвінка та форма заявки доступні без переходу до сторінки контактів.</p>
+      <div class="services-grid">
+        <article class="service-card">
+          <span class="service-price">від 1800 грн</span>
+          <h2>Портретна зйомка</h2>
+          <p>Фотосесія для особистого профілю, портфоліо або соціальних мереж.</p>
+          <ul class="service-list">
+            <li>1 година зйомки</li>
+            <li>15 оброблених фото</li>
+            <li>консультація щодо образу</li>
+          </ul>
+        </article>
+        <article class="service-card">
+          <span class="service-price">від 2500 грн</span>
+          <h2>Сімейна зйомка</h2>
+          <p>Фотосесія для родини у студії, вдома або на прогулянці.</p>
+          <ul class="service-list">
+            <li>1,5 години зйомки</li>
+            <li>25 оброблених фото</li>
+            <li>онлайн-галерея</li>
+          </ul>
+        </article>
+        <article class="service-card">
+          <span class="service-price">від 6500 грн</span>
+          <h2>Весільна зйомка</h2>
+          <p>Репортажна зйомка події з акцентом на головні моменти дня.</p>
+          <ul class="service-list">
+            <li>до 4 годин роботи</li>
+            <li>80 оброблених фото</li>
+            <li>передача через галерею</li>
+          </ul>
+        </article>
+        <article class="service-card">
+          <span class="service-price">від 1200 грн</span>
+          <h2>Предметна зйомка</h2>
+          <p>Фото товарів для невеликих брендів, соціальних мереж і каталогів.</p>
+          <ul class="service-list">
+            <li>до 10 предметів</li>
+            <li>базова обробка</li>
+            <li>кадри для веб-публікацій</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="order-title">
+      <h2 id="order-title">Залишити заявку</h2>
+      <p class="section-note">Для мобільної версії форма скорочена до трьох полів. Це зменшує навантаження на користувача та прискорює оформлення запиту.</p>
+      <form class="form-card" action="thanks.html" method="get">
+        <div class="mb-3">
+          <label class="form-label" for="order-name">Ім’я</label>
+          <input class="form-control" type="text" id="order-name" name="clientName" autocomplete="name" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label" for="order-phone">Телефон</label>
+          <input class="form-control" type="tel" id="order-phone" name="clientPhone" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label" for="order-package">Пакет</label>
+          <select class="form-select" id="order-package" name="package" autocomplete="off" required>
+            <option value="">Оберіть пакет</option>
+            <option value="portrait">Портретна зйомка</option>
+            <option value="family">Сімейна зйомка</option>
+            <option value="wedding">Весільна зйомка</option>
+            <option value="product">Предметна зйомка</option>
+          </select>
+        </div>
+        <button class="submit-button w-100" type="submit">Відправити</button>
+      </form>
+      <div class="card-actions">
+        <a class="phone-link" href="tel:+380671234567">Подзвонити фотографу</a>
+        <a class="btn-light-custom" href="gallery.html">Подивитися галерею</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mobile-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Юлія Калвенко</strong>
+        <p>Сторінка послуг оптимізована для мобільного вибору пакета фотозйомки.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Головна</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="tel:+380671234567">+38 (067) 123-45-67</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

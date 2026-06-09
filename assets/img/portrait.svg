@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-label="Портретна фотосесія">
+  <rect width="420" height="300" rx="26" fill="#f7e4d8"/>
+  <circle cx="210" cy="95" r="42" fill="#755346"/>
+  <path d="M128 246c16-62 52-94 82-94s66 32 82 94" fill="#b98a73"/>
+  <path d="M74 257h272" stroke="#fff7f1" stroke-width="10" stroke-linecap="round"/>
+</svg>

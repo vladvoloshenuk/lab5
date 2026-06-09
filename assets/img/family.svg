@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-label="Сімейна фотосесія">
+  <rect width="420" height="300" rx="26" fill="#efe7dc"/>
+  <circle cx="150" cy="110" r="33" fill="#9a6b59"/>
+  <circle cx="218" cy="92" r="39" fill="#7c554b"/>
+  <circle cx="275" cy="124" r="27" fill="#b7836d"/>
+  <path d="M92 245c16-67 48-94 79-94s49 26 61 94" fill="#cba28d"/>
+  <path d="M178 245c18-82 55-116 88-116 39 0 67 43 78 116" fill="#8b675d"/>
+</svg>

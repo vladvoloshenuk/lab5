@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-label="Весільна фотосесія">
+  <rect width="420" height="300" rx="26" fill="#f5ece8"/>
+  <path d="M166 76c38 0 53 32 44 63-7 24-33 49-44 60-12-11-37-36-45-60-9-31 7-63 45-63z" fill="#d8a994"/>
+  <path d="M254 76c38 0 53 32 44 63-7 24-33 49-44 60-12-11-37-36-45-60-9-31 7-63 45-63z" fill="#6f5148" opacity="0.95"/>
+  <path d="M96 238h228" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+</svg>

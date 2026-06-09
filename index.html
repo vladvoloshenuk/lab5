@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Юлія Калвенко — мобільне портфоліо фотографа</title>
+  <meta name="description" content="Мобільна версія сайту фотографа Юлії Калвенко з портфоліо, послугами, активним телефоном і короткою формою заявки.">
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до вмісту</a>
+  <header class="mobile-header">
+    <nav class="nav-shell" aria-label="Головна навігація">
+      <div class="d-flex align-items-center justify-content-between">
+        <a class="brand-link" href="index.html" aria-label="На головну сторінку">
+          <span class="brand-mark">ЮК</span>
+          <span><span class="brand-name-full">Юлія </span>Калвенко</span>
+        </a>
+        <button class="menu-button" type="button" aria-controls="main-menu" aria-expanded="false" data-menu-button>☰</button>
+      </div>
+      <div class="mobile-menu" id="main-menu" data-menu>
+        <a class="active" href="index.html">Головна</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="services.html">Послуги</a>
+        <a href="tel:+380671234567">Подзвонити</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="content">
+    <section class="page-section hero" aria-labelledby="main-title">
+      <div class="hero-card">
+        <div class="hero-text">
+          <p class="kicker">Мобільне портфоліо фотографа</p>
+          <h1 id="main-title">Фотограф Юлія Калвенко</h1>
+          <p>Сайт оптимізовано для смартфонів і невеликих планшетів. Користувач може швидко переглянути стиль зйомок, обрати послугу та залишити коротку заявку без зайвих полів.</p>
+          <div class="hero-actions">
+            <a class="btn-main" href="gallery.html">Переглянути роботи</a>
+            <a class="btn-light-custom" href="tel:+380671234567">+38 (067) 123-45-67</a>
+          </div>
+          <div class="stat-row" aria-label="Коротка статистика">
+            <div class="stat-item"><span class="stat-number">4</span><span class="stat-label">напрями</span></div>
+            <div class="stat-item"><span class="stat-number">30+</span><span class="stat-label">серій</span></div>
+            <div class="stat-item"><span class="stat-number">1 хв</span><span class="stat-label">заявка</span></div>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="assets/img/hero-camera.svg" alt="Стилізована камера для мобільного портфоліо">
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="about-title">
+      <h2 id="about-title">Про мобільну версію</h2>
+      <p class="section-note">Інтерфейс побудовано так, щоб основні дії були доступні з першого екрана. Меню відкривається великою кнопкою, телефон є активним посиланням, а інформаційні блоки розміщені в одну колонку на малих екранах.</p>
+      <div class="card-grid">
+        <article class="content-card">
+          <div class="icon" aria-hidden="true">📷</div>
+          <h3>Портфоліо</h3>
+          <p>Користувач швидко переходить до добірки робіт і переглядає категорії зйомок без горизонтального прокручування.</p>
+        </article>
+        <article class="content-card">
+          <div class="icon" aria-hidden="true">☎</div>
+          <h3>Швидкий зв’язок</h3>
+          <p>Номер телефону реалізовано як активний елемент, тому зі смартфона можна одразу здійснити дзвінок.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="request-title">
+      <h2 id="request-title">Коротка заявка</h2>
+      <p class="section-note">Форма містить тільки необхідні поля, використовує автозаповнення та передає значення всіх полів на сторінку підтвердження.</p>
+      <form class="form-card" action="thanks.html" method="get">
+        <div class="mb-3">
+          <label class="form-label" for="client-name">Ім’я</label>
+          <input class="form-control" type="text" id="client-name" name="clientName" autocomplete="name" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label" for="client-phone">Телефон</label>
+          <input class="form-control" type="tel" id="client-phone" name="clientPhone" autocomplete="tel" inputmode="tel" placeholder="+38 (0__) ___-__-__" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label" for="shoot-type">Тип зйомки</label>
+          <select class="form-select" id="shoot-type" name="shootType" autocomplete="off" required>
+            <option value="">Оберіть варіант</option>
+            <option value="portrait">Портретна</option>
+            <option value="family">Сімейна</option>
+            <option value="wedding">Весільна</option>
+            <option value="product">Предметна</option>
+          </select>
+        </div>
+        <button class="submit-button w-100" type="submit">Надіслати заявку</button>
+        <p class="form-help">Після натискання кнопки браузер передасть дані форми на сторінку підтвердження.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="mobile-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Юлія Калвенко</strong>
+        <p>Мобільна версія портфоліо фотографа для лабораторної роботи №5.</p>
+      </div>
+      <div class="footer-links">
+        <a href="gallery.html">Галерея</a>
+        <a href="services.html">Послуги</a>
+        <a href="tel:+380671234567">+38 (067) 123-45-67</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
